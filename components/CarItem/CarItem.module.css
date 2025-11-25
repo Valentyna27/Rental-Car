@@ -1,0 +1,121 @@
+.itemContent {
+  border-radius: 14px;
+  background-color: rgb(248, 252, 252);
+  transition: transform 250ms ease, box-shadow 250ms ease;
+}
+
+.itemContent:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.imageWrapper {
+  position: relative;
+}
+
+.image {
+  border-radius: 14px;
+  margin-bottom: 16px;
+}
+
+.icons {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: white;
+  stroke-width: 1.8;
+  transition: all 0.3s ease;
+}
+
+.carInfo {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 0px;
+  margin-bottom: 8px;
+}
+
+.carText {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.25;
+  display: flex;
+  align-items: center;
+}
+
+.modelColor {
+  color: var(--light-blue);
+  margin-left: 4px;
+}
+
+.companyInfo {
+  margin-bottom: 28px;
+}
+
+.rentText {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.33;
+  color: var(--gray);
+  margin-bottom: 4px;
+}
+
+.rentText span {
+  position: relative;
+  padding: 6px;
+}
+
+.rentText span:first-child {
+  padding-left: 0;
+}
+
+.rentText span:not(:last-child)::after,
+.rentText .rentalCompanySpan::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 1px;
+  height: 16px;
+  background-color: rgba(18, 20, 23, 0.1);
+}
+
+.button {
+  width: 100%;
+}
+
+.rentText .carTypeSpan {
+  padding-left: 0;
+}
+
+.favoriteBtn {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 30px;
+  height: 30px;
+  background: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(6px);
+  border: none;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.favoriteBtn:hover {
+  background: rgba(255, 255, 255, 0.6);
+  transform: scale(1.1);
+}
+
+.favoriteActive {
+  background: var(--white) !important;
+}
+
+.favoriteActive .icons {
+  fill: var(--light-blue) !important;
+  stroke: none !important;
+}

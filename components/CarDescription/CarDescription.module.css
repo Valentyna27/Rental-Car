@@ -1,0 +1,168 @@
+.contentWrapper {
+  display: flex;
+  flex-direction: row;
+  gap: 72px;
+  padding: 84px 120px 104px;
+}
+
+.image {
+  border-radius: 19px;
+  margin-bottom: 40px;
+}
+
+.form {
+  width: 640px;
+  height: 488px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 32px;
+  background: var(--white);
+  border: 1px solid var(--light-gray);
+  border-radius: 10px;
+}
+
+.formBlackText {
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1.2;
+  margin-bottom: 8px;
+}
+
+.formGrayText {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.25;
+  margin-bottom: 24px;
+  color: var(--gray);
+}
+
+.input,
+.textArea {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 12px 20px;
+  width: 576px;
+  height: 48px;
+  background: var(--beige);
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.25;
+  color: var(--black);
+  margin-bottom: 16px;
+}
+
+.textArea {
+  padding: 12px 20px 56px;
+  height: 88px;
+  resize: none;
+  overflow: hidden;
+  margin-bottom: 24px;
+}
+
+.input:focus,
+.textArea:focus,
+.input:hover,
+.textArea:hover {
+  border: 1px solid var(--black);
+}
+
+.input::placeholder,
+.textArea::placeholder {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.25;
+  color: #8d929a;
+}
+
+.button {
+  padding: 12px 51px;
+  width: 156px;
+  margin: 0 auto;
+}
+
+.aboutCarWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 68px;
+}
+
+.mainTitle,
+.price {
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1.33;
+}
+
+.mainTitle {
+  margin-bottom: 8px;
+}
+
+.row {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.location {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.price {
+  color: var(--light-blue);
+  margin-bottom: 32px;
+}
+
+.aboutCarList,
+.specificationsList,
+.accessoriesList,
+.conditionsList,
+.description,
+.row {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.25;
+}
+
+.aboutCarList,
+.specificationsList,
+.accessoriesList,
+.conditionsList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.infoWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 110px;
+}
+
+.subTitle {
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.conditionsList li,
+.specificationsList li,
+.accessoriesList li,
+.aboutCarList li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.icons {
+  flex-shrink: 0;
+}

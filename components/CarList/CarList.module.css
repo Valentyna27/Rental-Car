@@ -1,0 +1,15 @@
+.carsList {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  row-gap: 48px;
+  column-gap: 32px;
+  justify-content: center;
+  margin-bottom: 80px;
+}
+
+.carItem {
+  width: auto;
+  overflow: hidden;
+  border-radius: 8px;
+}

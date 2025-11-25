@@ -1,0 +1,6 @@
+.bars {
+  top: 50%;
+  left: 50%;
+  position: absolute;
+  transform: translate(-50%);
+}
